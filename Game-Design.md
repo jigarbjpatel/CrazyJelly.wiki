@@ -66,7 +66,7 @@ Week 5 (3/17 - 3/24/2015)
 * Level select scene
 * Determine what other polish is needed
 
-Week 6 (3/24 - 3/31/2015) - finishing the polish
+Week 6 (3/24 - 3/31/2015)
 
 * Screenshots
 * Write game description for App store!
