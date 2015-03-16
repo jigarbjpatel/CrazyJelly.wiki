@@ -5,7 +5,6 @@ Collide the main character with balls whose color is not same as main character.
 **Gameplay Mechanics**
 
 The world contains the main character and different colored balls. The main character can move sideways only. The balls will be moving from top to bottom of screen. The player has to move the main character such that it avoids the balls of color same as the color of main character and collide with balls of different color. The color of the main character will change to the ball color with which it collides.
-Different Levels will have variations in speed and number of balls.
 
 **Level Design**
 
