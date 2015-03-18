@@ -56,25 +56,30 @@ Actual Game development
 Week 1
 
 * Design and Implement Special Balls
-Blast to remove all the balls from screen
-colorful to remove all the balls of same color as character
-1 up - get extra life
-2x - points start increasing by 2 (doubles last point scale) - it should also double the rate at which special balls appear (this should appear only after 60 points)
-After 60 points increase the speed of balls moving down
-Add Lottery type ball - once in 100 points - which adds 100 points 
+ * Blast to remove all the balls from screen
+ * colorful to remove all the balls of same color as character
+ * 1 up - get extra life
+ * 2x - points start increasing by 2 (doubles last point scale) - it should also double the rate at which     special balls appear (this should appear only after 60 points)
+ * After 60 points increase the speed of balls moving down
+ * Add Lottery type ball - once in 100 points - which adds 100 points 
 
 Week 2
 
-On boarding experience
-Pause, Restart buttons
-About us - Copyright page
+* On boarding experience
+* Pause, Restart buttons
+* About us - Copyright page
 
-Week 5 (3/17 - 3/24/2015)
+Week 3
 
-* Level select scene
-* Determine what other polish is needed
+* Level 2 - Balls and Marbles (or mushrooms or asteroids or any fancy object)
+Add marbles along with balls - but their meaning is reversed - collide with same color marbles and avoid different colored marbles
 
-Week 6 (3/24 - 3/31/2015)
+Week 4
+* Level 3 - Create missions when user hits certain score - hit all red balls, avoid blue balls, hit only marbles, avoid all marbles… Let user roll a dice and based on result user gets assigned mission
 
+Week 5
+* Polish and Testing 
+
+Week 6
 * Screenshots
 * Write game description for App store!
