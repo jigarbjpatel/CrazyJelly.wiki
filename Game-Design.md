@@ -83,3 +83,4 @@ Week 5
 Week 6
 * Screenshots
 * Write game description for App store!
+* Convert to Android
