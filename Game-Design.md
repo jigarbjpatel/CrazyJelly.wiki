@@ -37,28 +37,37 @@ Classes/CCBs
 
 **MVP Milestones**
 
-Week 1 (2/17 - 2/24/2015)
+Prototype weeks
+
+Week 0
 
 * Design the board
 * Implement Moving Balls
 * Design Main Character
 * Main Character movement
 
-Week 2 (2/24 - 3/3/2015) - finishing a playable build
 
-* Implement Collision
+Week 1 
 * Points and Life Part
+* Implement Collision
 
-Week 3 (3/3 - 3/10/2015)
+Actual Game development
 
-* Finish and polish basic implementation
-* Level design
+Week 1
+
 * Design and Implement Special Balls
+Blast to remove all the balls from screen
+colorful to remove all the balls of same color as character
+1 up - get extra life
+2x - points start increasing by 2 (doubles last point scale) - it should also double the rate at which special balls appear (this should appear only after 60 points)
+After 60 points increase the speed of balls moving down
+Add Lottery type ball - once in 100 points - which adds 100 points 
 
-Week 4 (3/10 - 3/17/2015) 
+Week 2
 
-* Adding Sound and other graphic to make it more attractive
-* Testing
+On boarding experience
+Pause, Restart buttons
+About us - Copyright page
 
 Week 5 (3/17 - 3/24/2015)
 
