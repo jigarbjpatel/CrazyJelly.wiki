@@ -68,6 +68,7 @@ Week 2
 * On boarding experience
 * Pause, Restart buttons
 * About us - Copyright page
+* Collision Animation
 
 Week 3
 
