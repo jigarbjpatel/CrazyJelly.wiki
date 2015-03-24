@@ -74,6 +74,7 @@ Week 3
 
 * Level 2 - Balls and Marbles (or mushrooms or asteroids or any fancy object)
 Add marbles along with balls - but their meaning is reversed - collide with same color marbles and avoid different colored marbles
+* Add lanes on board and allow movement between lanes only (no standing in between)
 
 Week 4
 * Level 3 - Create missions when user hits certain score - hit all red balls, avoid blue balls, hit only marbles, avoid all marbles… Let user roll a dice and based on result user gets assigned mission
