@@ -54,13 +54,15 @@ Week 1
 Actual Game development
 
 Week 1
-
+------
 * Design and Implement Special Balls
- * Blast to remove all the balls from screen
- * colorful to remove all the balls of same color as character
- * 1 up - get extra life
  * 2x - points start increasing by 2 (doubles last point scale) - it should also double the rate at which     special balls appear (this should appear only after 60 points)
- * After 60 points increase the speed of balls moving down
+ * After 100 points and after 200 and 500 increase the speed of balls moving down
+ * Ligthning: to remove all the balls from screen
+ * Blast: colorful to remove all the balls of same color as character
+ * 1 up - get extra life
+
+Incomplete:
  * Add Lottery type ball - once in 100 points - which adds 100 points 
 
 Week 2
