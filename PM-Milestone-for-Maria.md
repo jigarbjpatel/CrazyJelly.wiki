@@ -15,6 +15,13 @@ Week 1
 * Pause and Restart buttons
 * score & history screen 
 
+Complete
+* Have the full experience of the game which includes following 
+* start game screen, game screen with core game play 
+* Have the final mechanics for the soldiers movement implemented - based on speed of the soldiers, stop them
+* Pause and Restart buttons
+* score & history screen
+
 Incomplete
 * Save game progress if the user exits the game and load that progress when the user re-enters the game
 
