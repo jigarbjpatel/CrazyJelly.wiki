@@ -25,6 +25,15 @@ Week 2
   * obstacles: rocks
   * Let user know which level he is in
 
+Complete
+* Save game progress if the user exits the game and load that progress when the user re-enters the game
+* Enemy can kill soldiers
+* 3 Levels for game
+* Let user know which level he is in
+
+Removed from plan
+* 2 more levels with obstacles
+
 Week 3
 ------
 * Add power ups in levels
