@@ -99,6 +99,17 @@ Week 3
   * Add messages
   * Enable/disable the levels
 
+Incomplete:
+* Collision Animation
+  * When the ball collides with the character, something will happen
+
+Complete:
+* Complete the five leves:
+  * Add messages
+  * Enable/disable the levels
+* Note: the levels do unlock, there are some bugs that need fixing while playing: the character sometimes gets duplicated
+
+
 Week 4
 ------
 * Level 2 - Balls and Marbles (or mushrooms or asteroids or any fancy object)
