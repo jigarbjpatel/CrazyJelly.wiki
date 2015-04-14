@@ -112,15 +112,26 @@ Complete:
 
 Week 4
 ------
-* Category 2 levels - Balls and Marbles (or mushrooms or asteroids or any fancy object)
-Add marbles along with balls - but their meaning is reversed - collide with same color marbles and avoid different colored marbles
+* Level 2 - Balls and Mushrooms
+  * Add mushrooms along with balls - but their meaning is reversed - collide with same color mushrooms and avoid different colored balls
+
+Complete
+* Collision Animation
+  * When the ball collides with the character, something will happen
+
+Week 4
+------
+Incomplete
+* Level 2 - Balls and Mushrooms
+  * Add mushrooms along with balls - but their meaning is reversed - collide with same color mushrooms and avoid different colored balls
+
 
 Week 5
-* Super Level
-* score history screen
+------
 * Polish and Testing 
 
 Week 6
+------
 * Screenshots
 * Write game description for App store!
 * Convert to Android
