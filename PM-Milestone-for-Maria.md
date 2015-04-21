@@ -69,6 +69,26 @@ Week 5
 ------
 * Add game analytics
 
+Incomplete
+* Add game analytics
+
 Week 6
 ------
-* Try to convert the game to Android
+* Polish
+* Level Change messages to be more prominent
+
+* Make a list of everything that could move
+* title of the game
+* Pause screen
+* score screen
+* ninjas
+* enemies
+* lives
+
+* Make a list of every user interaction
+* Touch location animation
+* Feedback when ninjas are not moving
+
+* Make list of every game object interaction
+* Ninja hits enemy
+* Ninja hits wall
