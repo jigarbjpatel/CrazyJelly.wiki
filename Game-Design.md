@@ -130,8 +130,28 @@ Week 5
 ------
 * Polish and Testing 
 
+Complete
+* Level 2 - Balls and Mushrooms
+  * Add mushrooms along with balls - but their meaning is reversed - collide with same color mushrooms and avoid different colored balls
+
+Incomplete
+* Polish and Testing 
+
 Week 6
 ------
-* Screenshots
-* Write game description for App store!
-* Convert to Android
+
+* Fix bug: the character sometimes disappears
+
+* Make a list of everything that could move
+  * The balls
+  * The character
+  * Score
+  * Lives
+  * Timer
+* Make a list of every user interaction
+  * Buttons
+  * Touch to move the character
+* Make list of every game object interaction
+  * Ball explosion when it collides with character
+  * Interaction between the character and a power up
+  * when the timer is up, animate character to let the user know a live has been lost
