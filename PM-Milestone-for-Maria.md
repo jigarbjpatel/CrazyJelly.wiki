@@ -78,17 +78,17 @@ Week 6
 * Level Change messages to be more prominent
 
 * Make a list of everything that could move
-* title of the game
-* Pause screen
-* score screen
-* ninjas
-* enemies
-* lives
+ * title of the game
+ * Pause screen
+ * score screen
+ * ninjas
+ * enemies
+ * lives
 
 * Make a list of every user interaction
-* Touch location animation
-* Feedback when ninjas are not moving
+ * Touch location animation
+ * Feedback when ninjas are not moving
 
 * Make list of every game object interaction
-* Ninja hits enemy
-* Ninja hits wall
+ * Ninja hits enemy
+ * Ninja hits wall
