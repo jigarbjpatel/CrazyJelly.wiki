@@ -92,3 +92,10 @@ Week 6
 * Make list of every game object interaction
  * Ninja hits enemy
  * Ninja hits wall
+
+Complete:
+* Game Analytics
+* Polish
+* Level message stays there
+* Bug when enemies spawned on top of heroes
+* Facebook Connection
