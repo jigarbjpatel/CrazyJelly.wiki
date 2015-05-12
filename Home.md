@@ -1,1 +1,1 @@
-Welcome to the Collide wiki!
+Welcome to the CrazyJelly wiki!
